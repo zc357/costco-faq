@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Costco 常見問題（FAQ）</title>
+  <style>
+    :root{
+      --text:#111;
+      --muted:#6b7280;
+      --line:#e5e7eb;
+      --bg:#ffffff;
+    }
+    body{
+      margin:0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+                   "Noto Sans TC", "Microsoft JhengHei", Arial, sans-serif;
+      color:var(--text);
+      background:var(--bg);
+    }
+
+    /* 容器：模擬圖片右側那種窄欄 */
+    .wrap{
+      max-width: 520px;
+      margin: 32px auto;
+      padding: 0 18px;
+    }
+
+    .title{
+      text-align:center;
+      font-weight:700;
+      letter-spacing:.5px;
+      margin: 0 0 14px 0;
+      font-size: 20px;
+    }
+
+    .faq{
+      border-top: 1px solid var(--line);
+    }
+
+    details{
+      border-bottom: 1px solid var(--line);
+      padding: 10px 0;
+    }
+
+    summary{
+      cursor: pointer;
+      list-style: none;
+      outline: none;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1.45;
+      padding-right: 18px;
+      position: relative;
+    }
+
+    /* 移除預設三角形 */
+    summary::-webkit-details-marker{ display:none; }
+
+    /* 自製右側符號 */
+    summary::after{
+      content: "+";
+      position:absolute;
+      right:0;
+      top:0;
+      color: var(--muted);
+      font-weight:700;
+    }
+    details[open] summary::after{
+      content: "–";
+    }
+
+    .answer{
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #374151;
+    }
+
+    .note{
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap" aria-label="Costco FAQ">
+    <h1 class="title">Costco 常見問題（FAQ）</h1>
+
+    <section class="faq">
+      <details>
+        <summary>Costco 是否採會員制？</summary>
+        <div class="answer">
+          是。Costco 採會員制度，需持會員卡入場與進行消費。
+        </div>
+      </details>
+
+      <details>
+        <summary>會員種類有哪些？</summary>
+        <div class="answer">
+          常見包含一般會員、商業會員；部分方案另有提供回饋/加值權益（依官方公告為準）。
+        </div>
+      </details>
+
+      <details>
+        <summary>退貨政策為何？</summary>
+        <div class="answer">
+          Costco 提供退貨政策；部分商品（如特定3C/家電等）可能有不同規範或期限，建議以官方規定為準。
+        </div>
+      </details>
+
+      <details>
+        <summary>為何商品價格常常改變？</summary>
+        <div class="answer">
+          可能受供應成本、促銷檔期、匯率、季節性供需與庫存策略影響，價格會隨市場狀況調整。
+        </div>
+      </details>
+
+      <details>
+        <summary>線上與實體商品及價格是否相同？</summary>
+        <div class="answer">
+          不一定相同。線上與賣場的商品組合、活動與物流成本不同，可能導致價格與品項差異。
+        </div>
+      </details>
+
+      <details>
+        <summary>美食區是否需要會員卡？</summary>
+        <div class="answer">
+          規定可能因地區/門市而異；請以各門市現場公告或官方說明為準。
+        </div>
+      </details>
+
+      <details>
+        <summary>為何 Costco 多為大包裝商品？</summary>
+        <div class="answer">
+          大包裝可降低單位成本、提升供應與陳列效率，讓會員取得更具性價比的選擇。
+        </div>
+      </details>
+
+      <details>
+        <summary>商品為什麼會突然下架？</summary>
+        <div class="answer">
+          可能因季節性商品結束、供應中止、改版換代、品質/法規或庫存策略等原因而下架。
+        </div>
+      </details>
+    </section>
+
+    <p class="note">
+      提醒：上面答案為示範文案。
+    </p>
+  </main>
+</body>
+</html>
